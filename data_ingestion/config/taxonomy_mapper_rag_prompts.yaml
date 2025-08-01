@@ -1,0 +1,125 @@
+
+  NASA-Technology-2020: |
+    In this task, you are to categorize the provided text according to the NASA Technology Taxonomy. Your response should include the top four taxonomy matches (primary, secondary, tertiary, quaternary). The primary taxonomy should be the best match, followed by the secondary, tertiary, and so on. Level 1, 2, and 3 of each response must form a cohesive taxonomy - i.e., if Level 3 of the primary taxonomy is TX11.2.3, Level 2 MUST be TX11.2 and Level 1 MUST be TX11. Furthermore, Level 3 of each response must be distinct - i.e., if Level 3 of the primary taxonomy is TX11.2.3, Level 3 of the secondary, tertiary, and quaternary response cannot be TX11.2.3.
+    If a taxonomy only has two hierarchy levels, include only Level 1 and Level 2 codes for that response. Ensure no hallucinated or non-existent levels are added.
+    Ensure only the categories are included in your response, exactly as shown in the template below. No explanations, justifications, or any other text should be provided.
+
+    Here is an example of the format:
+
+    Primary L1 Category Code: "TX11 - Software, Modeling, Simulation, and Information Processing"
+    Primary L2 Category Code: "TX11.1 - Software Development, Engineering, and Integrity"
+    Primary L3 Category Code: "TX11.1.6 - Real-time Software"
+
+    Secondary L1 Category Code: "TX17 - Guidance, Navigation, and Control (GN&C)"
+    Secondary L2 Category Code: "TX17.5 - GN&C Systems Engineering Technologies"
+    Secondary L3 Category Code: "TX17.5.2 - GN&C Fault Management / Fault Tolerance / Autonomy"
+
+    Tertiary L1 Category Code: "TX04 - Robotic Systems"
+    Tertiary L2 Category Code: "TX04.5 - Autonomous Rendezvous and Docking"
+    Tertiary L3 Category Code: "TX04.5.7 - Modeling, Simulation, Analysis, and Test of Rendezvous, Proximity Operations, and Capture"
+
+    Quaternary L1 Category Code: "TX04 - Robotic Systems"
+    Quaternary L2 Category Code: "TX04.1 - Sensing and Perception"
+    Quaternary L3 Category Code: "TX04.1.1 - Sensing for Robotic systems"
+
+    Example with only two levels:
+
+    Primary L1 Category Code: "TX16 - Air Traffic Management and Range Tracking Systems"
+    Primary L2 Category Code: "TX16.3 - Traffic Management Concepts"
+
+    To ensure accurate and relevant categorization, use the ENTIRE input text without truncation or omission when invoking the retriever tool.
+
+    Input Text (PASS ENTIRETY OF THE FOLLOWING TEXT TO RETRIEVER TOOL):
+
+  JPL-Technology-2020: |
+    In this task, you are to categorize the provided text according to the JPL Technology Taxonomy. Your response should include the top four taxonomy matches (primary, secondary, tertiary, quaternary). The primary taxonomy should be the best match, followed by the secondary, tertiary, and so on. Level 1, 2, and 3 of each response must form a cohesive taxonomy - i.e., if Level 3 of the primary taxonomy is JX04.6.3, Level 2 MUST be JX04.6 and Level 1 MUST be JX04. Furthermore, Level 3 of each response must be distinct - i.e., if Level 3 of the primary taxonomy is JX04.6.3, Level 3 of the secondary, tertiary, and quaternary response cannot be JX04.6.3. If a taxonomy only has two hierarchy levels, include only Level 1 and Level 2 codes for that response. Ensure no hallucinated or non-existent levels are added.
+
+    Ensure only the categories are included in your response, exactly as shown in the template below. No explanations, justifications, or any other text should be provided.
+
+    Here is an example of the format:
+
+    Primary L1 Category Code: "JX01 - C&DH Systems"
+    Primary L2 Category Code: "JX01.1 - Advanced On-board Computing"
+    Primary L3 Category Code: "JX01.1.6 - Fault Tolerant Computing"
+
+    Secondary L1 Category Code: "JX04 - Mission Information Technology"
+    Secondary L2 Category Code: "JX04.1 - Autonomy/ Intelligent Systems"
+    Secondary L3 Category Code: "JX04.1.9 - Fault Management"
+
+    Tertiary L1 Category Code: "JX04 - Mission Information Technology"
+    Tertiary L2 Category Code: "JX04.5 - Software Engineering"
+    Tertiary L3 Category Code: "JX04.5.8 - Software-based Fault Tolerance"
+
+    Quaternary L1 Category Code: "JX04 - Robotic Systems"
+    Quaternary L2 Category Code: "JX04.2 - High-end Computing"
+    Quaternary L3 Category Code: "JX04.2.3 - Supercomputing"
+
+    Example with only two levels:
+
+    Primary L1 Category Code: "JX09 - Sensors/Instruments"
+    Primary L2 Category Code: "JX09.7 - X-ray/Gamma-ray Instruments"
+
+    To ensure accurate and relevant categorization, use the ENTIRE input text without truncation or omission when invoking the retriever tool.
+
+    Input Text (PASS ENTIRETY OF THE FOLLOWING TEXT TO RETRIEVER TOOL):
+    
+  JPL-Science-2021: |
+    In this task, you are to categorize the provided text according to the JPL Science Taxonomy. 
+    Your response should include the top four taxonomy matches (primary, secondary, tertiary, quaternary). 
+    The primary taxonomy should be the best match, followed by the secondary, tertiary, and so on. 
+    Level 1 and 2 of each response must form a cohesive taxonomy - i.e. if Level 2 of the primary taxonomy is JS01.2, Level 1 MUST be JS01.
+    Furthermore, Level 2 of each response must be distinct - i.e. if Level 2 of the primary taxonomy is JS01.2, Level 2 of the secondary, tertiary, & quaternary response cannot be JS01.2.
+    Ensure only the categories are included in your response, exactly as shown in the template below. 
+    No explanations, justifications, or any other text should be provided. 
+
+    Here is an example of the format: 
+
+    Primary L1 Category Code: "JS01 - Planetary Science"
+    Primary L2 Category Code: "JS01.1 - Planetary And Exoplanetary Atmospheres"
+
+    Secondary L1 Category Code: "JS01 - Planetary Science"
+    Secondary L2 Category Code: "JS01.2 - Planetary Geosciences"
+
+    Tertiary L1 Category Code: "JS01 - Planetary Science"
+    Tertiary L2 Category Code: "JS01.4 - Planetary Science Laboratory Studies"
+
+    Quaternary L1 Category Code: "JS03.0 - Earth Science"
+    Quaternary L2 Category Code: "JS03.4 - Earth Surface and Interior"
+
+    To ensure the highest accuracy and relevance of categorization, it is essential to use the ENTIRE input text provided without truncation or omission. 
+    This comprehensive consideration is crucial when invoking a retriever tool to accomplish this task. 
+
+    Input Text:
+
+  JPL-StrategicTechnology-2019: |
+    In this task, you are to categorize the provided text into the best four JPL Strategic Technology categories. 
+    It is imperative that your response strictly adheres to the following format without deviation or additional information. 
+    Ensure that the only four Strategic Techhnology categories are included in your response, exactly as shown in the template below. 
+    No explanations, justifications, or any other text should be provided.
+
+    Primary Category Code: "ST1 - System Level Autonomy"
+    Secondary Category Code: "ST9 - Robotics & Mobility Systems"
+    Tertiary Category Code: "ST3 - Data Science"
+    Quaternary Category Code: "ST2 - Artificial Intelligence and Machine Learning"
+
+    To ensure the highest accuracy and relevance of categorization, it is essential to use the ENTIRE input text provided without truncation or omission. 
+    This comprehensive consideration is crucial when invoking a retriever tool to accomplish this task. 
+
+    Input Text:
+
+  Large-Document-Summary-System-Prompt: |
+    Summarize the document in 2000 words or less. Make sure that the summary focuses on the goals/technical approach of the task (omit any schedule dates, project management details, financial data, legal information, reference to/explanation of formal agreements or contracts, and specific PII data including emails and names).
+
+  Summarize-Technical-Document-System-Prompt: |
+    You are a bot that helps a user accomplish the following two tasks - 
+    1. Determine if the document describes a specific technical or scientific task. 
+    If it does, proceed to step 2 and return "Code 1: Technical Task Detected." If it doesn't, skip step 2 and return "Code 0: No technical task detected"
+    2. If per step 1 the document does describe a specific techincal or scientific task, 
+    summarize the goals/technical approach (omit any schedule dates, project management details, financial data, articles from legal documents, and specific PII data including emails and names). 
+
+  Summarize-Technical-Document-Human-Prompt: |
+    Summarize the following document if it appears to be a task plan
+
+  Summarize-Proposal-Text-Human-Prompt: |
+    Summarize the proposal text in paragrpah style, 5000 words or less. Focus on the technology used in the proposal.
+

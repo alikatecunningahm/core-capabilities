@@ -1,0 +1,5 @@
+keybert=0.8.3
+bert-extractive-summarizer==0.6.1
+yarg==0.1.9
+docopt==0.6.2
+sqlalchemy==1.4.36

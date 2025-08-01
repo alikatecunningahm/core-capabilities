@@ -1,0 +1,42 @@
+sources: ['getfunded','rtd','surp','jroc','pdrdf','cif','techport','cap','nspo','techprojects','watchlist','cms','webofscience']
+
+affilitionAcronyms:
+  UCLA: "University of California Los Angeles"
+  UCSB: "University of California Santa Barbara"
+  USC: "University of Southern California"
+  UC DAVIS: "University of California Davis"
+  UC IRVINE: "University of California Irvine"
+  UC BERKELEY: "University of California Berkeley"
+  UC RIVERSIDE: "Univeristy of California Riverside"
+  JHUAPL: "Johns Hopkins University"
+  GSFC: "Goddard Space Flight Center"
+  MSFC: "Marshall Space Flight Center"
+  JPL: "Jet Propulsion Laboratory"
+  LARC: "Langley Research Center"
+  KSC: "Kennedy Space Center"
+  GRC: "Glenn Research Center"
+  JSC: "Johnson Space Center"
+  ARC: "Ames Research Center"
+  AMES: "Ames Research Center"
+
+match_dict:
+  Autonomy: ['auton\w*']
+  EDL: ['edl','entry desc\w*']
+  In_Situ_TLS-All: ['in.*situ','tls|tunable laser spec\w*']
+  Mass_Spectrometer: ['mass spectrom\w*']
+  Imaging_Spectrometer: ['imag.* spectrom\w*']
+  Telescope: ['telescope\w*']
+  UV_Detector-All: ['uv|ultraviolet', 'detect\w*']
+  MKID: ['m?kid','(microwave )?kinetic inductance']
+  TES: ['tes','transition edge sensor\w*']
+  Cosmic_Microwave_Background: ['cmb','cosmic microwave background', 'cmd', 'cosmic microwave detect\w*']
+  Exoplanet: ['exoplanet\w*']
+  Radar: ['radar']
+  Radiometer: ['radiomet\w*']
+  Quantum: ['quantum']
+  Deep_Space_Tracking: ['deep space track\w*','dsn','deep space net\w*']
+  Antenna_Array-All: ['antenna','array\w*']
+  Radio_Science: ['radio science']
+  Transceiver: ['transceiver\w*']
+  Propulsion: ['propulsion']
+
